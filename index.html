@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anjali | Aspiring Data Analyst | Python &amp; AI/ML Enthusiast</title>
+<meta name="description" content="Portfolio of Anjali, an aspiring data analyst learning Python, SQL, statistics and machine learning through hands-on projects.">
+<meta name="theme-color" content="#0B1120">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Anjali | Aspiring Data Analyst">
+<meta property="og:description" content="Learning Today. Building Tomorrow. Exploring the World of Data &amp; AI.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2360A5FA'/%3E%3Cstop offset='.55' stop-color='%238B5CF6'/%3E%3Cstop offset='1' stop-color='%23F0ABFC'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='36' font-weight='700' text-anchor='middle' fill='white'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{--bg:#0B1120;--bg-2:#111827;--blue:#3B82F6;--purple:#8B5CF6;--text:#F9FAFB;--muted:#9CA3AF;--cyan:#22D3EE;--lavender:#C4B5FD;--rose:#F0ABFC;--sky:#60A5FA;--sig:linear-gradient(120deg,#60A5FA 0%,#8B5CF6 55%,#F0ABFC 100%);--btn:linear-gradient(135deg,#3B82F6,#8B5CF6);--line:rgba(255,255,255,.09);--head:"Sora",system-ui,-apple-system,"Segoe UI",sans-serif;--body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%;scrollbar-color:#6D4FD8 #0B1120;scrollbar-width:thin}
+body{font-family:var(--body);background:var(--bg);color:var(--text);font-size:clamp(1rem,.95rem + .25vw,1.125rem);line-height:1.65;overflow-x:hidden}
+::selection{background:rgba(139,92,246,.5);color:#fff}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#0B1120}::-webkit-scrollbar-thumb{background:linear-gradient(#3B82F6,#8B5CF6);border-radius:10px;border:2px solid #0B1120}
+a{color:inherit;text-decoration:none}ul{list-style:none}svg{display:block}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:10px}
+h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;line-height:1.12}
+.sig{background:var(--sig);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px;position:relative}
+main{position:relative;z-index:1}
+section{padding:72px 0}
+.muted{color:var(--muted)}
+/* background layers */
+.orb{position:fixed;border-radius:50%;filter:blur(60px);pointer-events:none;z-index:0}
+.o1{width:300px;height:300px;top:-60px;left:-80px;background:rgba(59,130,246,.28);animation:d1 22s ease-in-out infinite alternate}
+.o2{width:280px;height:280px;right:-90px;top:38%;background:rgba(139,92,246,.24);animation:d2 26s ease-in-out infinite alternate}
+.o3{display:none;width:420px;height:420px;bottom:-120px;left:-100px;background:rgba(34,211,238,.12);animation:d3 18s ease-in-out infinite alternate}
+@keyframes d1{to{transform:translate(18vw,12vh) scale(1.2)}}
+@keyframes d2{to{transform:translate(-14vw,-10vh) scale(1.15)}}
+@keyframes d3{to{transform:translate(12vw,-14vh) scale(1.25)}}
+.gridbg{position:fixed;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 75% 65% at 50% 40%,#000 15%,transparent 75%);mask-image:radial-gradient(ellipse 75% 65% at 50% 40%,#000 15%,transparent 75%)}
+.grain{position:fixed;inset:0;z-index:40;pointer-events:none;opacity:.02;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.prog{position:fixed;top:0;left:0;width:100%;height:3px;background:var(--sig);transform-origin:0 50%;transform:scaleX(0);z-index:60}
+/* glass */
+.glass{position:relative;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:20px;-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 10px 40px rgba(59,130,246,.07);transition:transform .35s,box-shadow .35s,border-color .35s}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass{background:#111827}}
+.glass::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:linear-gradient(135deg,var(--blue),var(--purple));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask-composite:exclude;opacity:0;transition:opacity .35s;pointer-events:none}
+.glass::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(139,92,246,.16),transparent 70%)}
+.glass:hover{transform:translateY(-4px);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 18px 50px rgba(139,92,246,.24)}
+.glass:hover::before{opacity:1}
+.glass.static:hover{transform:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 10px 40px rgba(59,130,246,.07)}
+.glass.static:hover::before{opacity:0}
+@media(pointer:fine){.glass:hover::after{opacity:1}}
+.pad{padding:28px}
+/* headings */
+.eyebrow{font:600 .75rem/1 var(--body);letter-spacing:.06em;text-transform:uppercase;background:linear-gradient(120deg,#60A5FA,#C4B5FD,#F0ABFC);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:14px;display:inline-block}
+h2{font-size:clamp(1.9rem,1.3rem + 2.6vw,2.75rem);font-weight:700}
+h2::after{content:"";display:block;width:56px;height:3px;border-radius:3px;background:var(--sig);margin-top:16px}
+.lead{color:var(--muted);max-width:60ch;margin:20px 0 40px}
+/* buttons */
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border-radius:12px;font:700 1.2rem/1 var(--body);color:#fff;border:1px solid transparent;transition:transform .3s,background-position .5s,box-shadow .3s,border-color .3s}
+.btn-p{background:var(--btn);background-size:200% 200%;background-position:0 50%;box-shadow:0 8px 28px rgba(139,92,246,.35)}
+.btn-p::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.28) 50%,transparent 65%);transform:translateX(-120%);animation:sweep 4.5s ease-in-out infinite}
+@keyframes sweep{60%,100%{transform:translateX(120%)}}
+.btn-p:hover{background-position:100% 50%;transform:translateY(-2px);box-shadow:0 12px 34px rgba(139,92,246,.5)}
+.btn-g{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.22);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.btn-g:hover{border-color:var(--lavender);background:rgba(196,181,253,.1);transform:translateY(-2px)}
+.ico{width:20px;height:20px;flex:none;stroke:currentColor}
+.ulink{background:linear-gradient(var(--sky),var(--rose)) 0 100%/0 2px no-repeat;transition:background-size .3s}
+.ulink:hover{background-size:100% 2px}
+/* nav */
+.nav{position:fixed;top:16px;left:16px;right:16px;max-width:1100px;margin:0 auto;z-index:50;border-radius:999px;display:flex;align-items:center;justify-content:space-between;height:60px;padding:0 8px 0 24px}
+.logo{font:800 1.25rem var(--head);letter-spacing:-.02em;min-height:44px;display:flex;align-items:center}
+.menu{display:none;position:absolute;top:calc(100% + 10px);left:0;right:0;padding:12px 20px 20px;border-radius:20px;background:rgba(17,24,39,.92);border:1px solid var(--line);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+.menu.open{display:block}
+.nl{display:flex;align-items:center;min-height:48px;color:var(--muted);font-weight:500;position:relative}
+.nl:hover,.nl[aria-current=true]{color:var(--text)}
+.menu .btn{width:100%;margin-top:12px}
+.cta{display:none}
+.burger{width:44px;height:44px;border:0;background:none;color:var(--text);display:grid;place-items:center;cursor:pointer;border-radius:50%}
+.burger span,.burger span::before,.burger span::after{display:block;width:20px;height:2px;background:currentColor;border-radius:2px;transition:transform .25s,background .25s;content:""}
+.burger span{position:relative}.burger span::before{position:absolute;top:-6px}.burger span::after{position:absolute;top:6px}
+.burger[aria-expanded=true] span{background:transparent}
+.burger[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+/* hero */
+.hero{padding:132px 0 72px}
+.hero .wrap{display:grid;gap:48px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:8px 18px;border-radius:999px;font-size:.8125rem;font-weight:500;margin-bottom:28px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--cyan);animation:pulse 2s infinite;flex:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,211,238,.6)}70%,100%{box-shadow:0 0 0 10px rgba(34,211,238,0)}}
+h1{font-size:clamp(2.75rem,1.5rem + 6vw,5rem);font-weight:800;letter-spacing:-.035em;margin-bottom:20px}
+.explore{font:600 clamp(1.15rem,1rem + .8vw,1.5rem) var(--head);margin-bottom:20px}
+.rot{display:inline-block;transition:opacity .35s,translate .35s}
+.rot.out{opacity:0;translate:0 -8px}
+.pitch{color:#D1D5DB;max-width:56ch;margin-bottom:32px}
+.cta-row{display:flex;flex-direction:column;gap:12px;margin-bottom:32px}
+.social{display:flex;gap:12px;margin-bottom:28px}
+.social a{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;color:var(--muted)}
+.social a:hover{color:var(--text)}
+.tag{font-size:.9375rem;font-style:italic;background:linear-gradient(90deg,var(--muted) 0%,#fff 50%,var(--muted) 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 4s linear infinite}
+@keyframes sh{to{background-position:-200% 0}}
+.panel{padding:20px;max-width:480px;width:100%;justify-self:center}
+.photo-crop{aspect-ratio:1/1;overflow:hidden;border-radius:14px}
+.panel img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 40%;transform:scale(1.18)}
+.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.6s ease forwards .4s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.pop{opacity:0;animation:pop .6s ease forwards}
+@keyframes pop{to{opacity:1}}
+/* grids */
+.grid{display:grid;gap:24px;grid-template-columns:1fr}
+.ib{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;margin-bottom:20px;position:relative;background:rgba(255,255,255,.03)}
+.ib::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(135deg,var(--sky),var(--purple),var(--rose));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask-composite:exclude}
+.ib .ico{width:24px;height:24px;stroke:url(#ig)}
+.card h3{font-size:1.125rem;font-weight:700;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.9375rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.05);font-size:.8125rem;font-weight:500;letter-spacing:.02em}
+/* about */
+.about{display:grid;gap:24px}
+.about p{color:#D1D5DB}.about p+p{margin-top:16px}
+.side h3{font-size:.9375rem;margin-bottom:12px}
+.side .chips{margin-bottom:24px}
+.side li.i{color:var(--muted);font-size:.9375rem;padding-left:18px;position:relative;margin-top:6px}
+.side li.i::before{content:"";position:absolute;left:0;top:.7em;width:6px;height:6px;border-radius:50%;background:var(--sig)}
+.cert{margin-top:24px;padding-top:20px;border-top:1px solid var(--line);font-size:.875rem;color:var(--lavender)}
+/* skills */
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:28px;font-size:.8125rem;color:var(--muted)}
+.skills{display:grid;gap:24px}
+.skills h3{font-size:1rem;margin-bottom:16px}
+.skill{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;padding:12px 0;border-top:1px solid var(--line);font-weight:500;font-size:.9375rem}
+.skill:first-of-type{border-top:0}
+.lv{display:flex;align-items:center;gap:10px}
+.lv small{font-size:.75rem;color:var(--lavender);min-width:62px;text-align:right}
+.steps{display:flex;gap:4px}
+.steps i{width:16px;height:8px;border-radius:999px;background:rgba(255,255,255,.14)}
+.steps i.on{background:linear-gradient(90deg,var(--sky),var(--purple));box-shadow:0 0 10px rgba(96,165,250,.65)}
+/* projects */
+.projects{display:grid;gap:32px;grid-template-columns:1fr}
+.proj{overflow:hidden;display:flex;flex-direction:column}
+.p1{--a:#3B82F6;--b:#22D3EE}.p2{--a:#8B5CF6;--b:#3B82F6}.p3{--a:#F0ABFC;--b:#8B5CF6}
+.media{aspect-ratio:1.85/1;display:grid;place-items:center;background:#111C33;background:color-mix(in srgb,var(--a) 14%,#0E1426);border-bottom:1px solid var(--line)}
+.media svg{width:66%;height:auto;max-height:78%}
+.pbody{padding:20px 24px 24px;display:flex;flex-direction:column;flex:1}
+.meta{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;margin-bottom:16px}
+.av{width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,var(--a),var(--b));display:grid;place-items:center;color:#0B1120}
+.av svg{width:12px;height:12px}
+.mt{font-size:.8125rem;font-weight:600}
+.badge{font-size:.75rem;padding:2px 10px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid var(--line);color:var(--lavender);font-weight:500}
+.mtags{margin-left:auto;display:flex;flex-wrap:wrap;gap:4px 12px;font:500 .75rem ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted)}
+.proj h3{font-size:1.25rem;margin-bottom:10px}
+.lab{font-size:.8125rem;font-weight:600;margin:16px 0 8px}
+.plink{margin-top:auto;padding-top:16px;align-self:flex-start;min-height:60px;display:inline-flex;align-items:flex-end;font-weight:600;font-size:.9375rem;color:var(--sky)}
+.plink span{padding-bottom:2px}
+/* contact */
+.cbox{padding:32px 24px;overflow:hidden}
+.cbox::before{opacity:1}
+.cbox.static:hover::before{opacity:1}
+.cbox{box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 0 80px rgba(139,92,246,.2)}
+.cbox.static:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 0 80px rgba(139,92,246,.2)}
+.cbox h2{margin-bottom:0}
+.cgrid{display:grid;gap:16px;grid-template-columns:1fr;margin:32px 0}
+.cc{display:flex;gap:16px;align-items:center;padding:16px 20px;min-height:72px;border-radius:16px}
+.cc .ib{margin:0;flex:none;width:44px;height:44px}
+.cc b{display:block;font-size:.9375rem}
+.cc .v{display:block;color:var(--muted);font-size:.875rem;overflow-wrap:anywhere}
+footer{position:relative;z-index:1;padding:40px 0;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:.875rem}
+footer p+p{margin-top:8px}
+footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--text);font-weight:500}
+/* reveal */
+.reveal{transition:opacity .8s ease var(--d,0s),translate .8s ease var(--d,0s),transform .35s,box-shadow .35s,border-color .35s}
+.js .reveal{opacity:0;translate:0 26px}
+.js .reveal.in{opacity:1;translate:0 0}
+@media(min-width:640px){
+ .o1{width:620px;height:620px;filter:blur(110px)}.o2{width:520px;height:520px;filter:blur(110px)}.o3{display:block;filter:blur(110px)}
+ .grain{opacity:.035}
+ .grid,.projects,.skills{grid-template-columns:repeat(2,1fr)}
+ .cgrid{grid-template-columns:repeat(2,1fr)}
+ .cta-row{flex-direction:row}
+ .cbox{padding:56px 48px}
+}
+@media(min-width:860px){
+ section{padding:120px 0}
+ .hero{padding:168px 0 120px}
+ .hero .wrap{grid-template-columns:1.15fr .85fr}
+ .burger,.menu .btn{display:none}
+ .menu{display:flex;position:static;padding:0;background:none;border:0;-webkit-backdrop-filter:none;backdrop-filter:none;gap:4px}
+ .nl{padding:0 14px}
+ .nl::after{content:"";position:absolute;left:14px;right:14px;bottom:8px;height:2px;border-radius:2px;background:var(--sig);transform:scaleX(0);transition:transform .3s}
+ .nl:hover::after,.nl[aria-current=true]::after{transform:scaleX(1)}
+ .cta{display:inline-flex;min-height:44px}
+ .about{grid-template-columns:1.4fr 1fr}
+ .pad{padding:32px}
+}
+@media(min-width:1024px){
+ .grid,.projects,.skills{grid-template-columns:repeat(3,1fr)}
+ .projects{gap:48px 32px}
+ .cgrid{grid-template-columns:repeat(4,1fr)}
+}
+@media(max-width:639px){.cta-row .btn{width:100%}.mtags{margin-left:0;width:100%}.nav{padding-left:20px}}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ .js .reveal{opacity:1;translate:none}
+ .draw{stroke-dashoffset:0}.pop{opacity:1}
+ .tag{background:none;color:var(--muted)}
+ .btn-p::after{display:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+ <defs><linearGradient id="ig" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60A5FA"/><stop offset=".55" stop-color="#8B5CF6"/><stop offset="1" stop-color="#F0ABFC"/></linearGradient></defs>
+ <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+ <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+ <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+ <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></g></symbol>
+ <symbol id="i-chart" viewBox="0 0 24 24"><g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></g></symbol>
+ <symbol id="i-code" viewBox="0 0 24 24"><g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></g></symbol>
+ <symbol id="i-db" viewBox="0 0 24 24"><g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></g></symbol>
+ <symbol id="i-ml" viewBox="0 0 24 24"><g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/><path d="m7 6.5 3.4 4M7 17.5l3.4-4M14 12h3"/></g></symbol>
+ <symbol id="i-spark" viewBox="0 0 24 24"><g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5 12 9l5.5 2-5.5 2-2 5.5-2-5.5-5.5-2L8 9l2-5.5ZM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16Z"/></g></symbol>
+</svg>
+<div class="orb o1" aria-hidden="true"></div><div class="orb o2" aria-hidden="true"></div><div class="orb o3" aria-hidden="true"></div>
+<div class="gridbg" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
+<div class="prog" id="prog" aria-hidden="true"></div>
+
+<header>
+ <div class="nav glass static">
+  <a class="logo" href="#top" aria-label="Anjali, back to top">Anjali</a>
+  <nav aria-label="Main">
+   <ul class="menu" id="menu">
+    <li><a class="nl" href="#about">About</a></li>
+    <li><a class="nl" href="#skills">Skills</a></li>
+    <li><a class="nl" href="#projects">Projects</a></li>
+    <li><a class="nl" href="#contact">Contact</a></li>
+    <li><a class="btn btn-p" href="#contact">Get in touch</a></li>
+   </ul>
+  </nav>
+  <a class="btn btn-p cta" href="#contact">Get in touch</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+ <div class="wrap">
+  <div>
+   <p class="pill glass static reveal"><span class="dot" aria-hidden="true"></span>Aspiring Data Analyst | Python &amp; AI/ML Enthusiast</p>
+   <h1 id="h1" class="reveal" style="--d:.08s">Hi, I'm <span class="sig">Anjali.</span></h1>
+   <p class="explore reveal" style="--d:.16s">I explore <span class="rot sig" id="rot">Data Analytics</span></p>
+   <p class="pitch reveal" style="--d:.24s">I'm an enthusiastic learner exploring the world of data analytics and artificial intelligence, building practical projects and developing skills to solve real-world problems through data.</p>
+   <div class="cta-row reveal" style="--d:.32s">
+    <a class="btn btn-p" href="#projects">View Projects</a>
+    <a class="btn btn-g" href="#contact">Contact Me</a>
+   </div>
+   <div class="social reveal" style="--d:.4s">
+    <a class="glass static" data-link="github" href="#" aria-label="GitHub" style="border-radius:12px"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg></a>
+    <a class="glass static" data-link="linkedin" href="#" aria-label="LinkedIn" style="border-radius:12px"><svg class="ico" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+    <a class="glass static" data-link="email" href="#" aria-label="Email" style="border-radius:12px"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg></a>
+   </div>
+   <p class="tag reveal" style="--d:.48s">Learning Today. Building Tomorrow. Exploring the World of Data &amp; AI.</p>
+  </div>
+  <div class="panel glass reveal" style="--d:.3s">
+   <div class="photo-crop">
+    <img src="WhatsApp Image 2026-12-16 at 5.48.11 PM.jpeg" alt="Anjali, aspiring data analyst">
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="about" aria-labelledby="about-h">
+ <div class="wrap about">
+  <div class="glass static pad reveal">
+   <p class="eyebrow">01 / About</p>
+   <h2 id="about-h">About me</h2>
+   <div style="margin-top:24px">
+    <p>Hi! I'm Anjali, an aspiring Data Analyst with a strong interest in technology, programming, and artificial intelligence. I'm currently building my technical foundation in Python, SQL, Statistics, Data Analytics, and Machine Learning. I believe the best way to learn technology is by applying it, which is why I'm continuously working on hands-on projects and experimenting with real-world datasets.</p>
+    <p>Although I'm at the beginning of my professional journey, I'm passionate about learning, solving problems, and turning theoretical knowledge into practical solutions. My goal is to grow into a skilled data professional who can create meaningful impact through data-driven thinking.</p>
+   </div>
+  </div>
+  <aside class="glass static pad side reveal" style="--d:.12s" aria-label="Currently learning">
+   <h3>Currently learning</h3>
+   <ul class="chips"><li class="chip">Python</li><li class="chip">SQL</li><li class="chip">Statistics</li><li class="chip">Data Analytics</li><li class="chip">Machine Learning</li></ul>
+   <h3>Personal interests</h3>
+   <ul>
+    <li class="i">Exploring new technologies and tools</li>
+    <li class="i">Solving analytical and logical problems</li>
+    <li class="i">Building small projects to strengthen practical knowledge</li>
+    <li class="i">Learning about artificial intelligence and emerging technologies</li>
+    <li class="i">Sharing my learning journey with the tech community</li>
+   </ul>
+   <p class="cert">Certification: AI &amp; Machine Learning course, NSTI Haldwani (2026)</p>
+  </aside>
+ </div>
+</section>
+
+<section id="interests" aria-labelledby="int-h">
+ <div class="wrap">
+  <p class="eyebrow reveal">02 / Interests</p>
+  <h2 id="int-h" class="reveal">Areas of interest</h2>
+  <p class="lead reveal"><em>Currently learning and building practical capabilities in the following areas.</em></p>
+  <div class="grid">
+   <article class="glass card pad reveal"><div class="ib"><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg></div><h3>Data Analytics</h3><p>Exploring datasets, identifying patterns, performing exploratory data analysis, and communicating insights.</p></article>
+   <article class="glass card pad reveal" style="--d:.08s"><div class="ib"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg></div><h3>Python Programming</h3><p>Learning Python fundamentals, data structures, Pandas, NumPy, and data visualization.</p></article>
+   <article class="glass card pad reveal" style="--d:.16s"><div class="ib"><svg class="ico" aria-hidden="true"><use href="#i-db"/></svg></div><h3>SQL &amp; Database Management</h3><p>Practicing SQL queries, joins, aggregations, subqueries, and database operations.</p></article>
+   <article class="glass card pad reveal"><div class="ib"><svg class="ico" aria-hidden="true"><use href="#i-ml"/></svg></div><h3>Machine Learning</h3><p>Exploring supervised and unsupervised learning, model building, and evaluation.</p></article>
+   <article class="glass card pad reveal" style="--d:.08s"><div class="ib"><svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg></div><h3>Generative AI</h3><p>Learning about large language models, prompt engineering, and AI-powered applications.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="skills" aria-labelledby="sk-h">
+ <div class="wrap">
+  <p class="eyebrow reveal">03 / Skills</p>
+  <h2 id="sk-h" class="reveal">Skills</h2>
+  <p class="lead reveal" style="margin-bottom:20px">The skills I'm actively learning, shown by how far along I am.</p>
+  <p class="legend reveal" aria-label="Level scale, from first to last"><span>Beginner</span><span>Learning</span><span>Practicing</span><span>Building</span></p>
+  <div class="skills" id="skillGrid"></div>
+ </div>
+</section>
+
+<section id="projects" aria-labelledby="pr-h">
+ <div class="wrap">
+  <p class="eyebrow reveal">04 / Projects</p>
+  <h2 id="pr-h" class="reveal">Projects &amp; learning portfolio</h2>
+  <p class="lead reveal">Hands-on practice projects built while learning.</p>
+  <div class="projects">
+   <article class="glass proj p1 reveal">
+    <div class="media"><svg viewBox="0 0 300 160" aria-hidden="true" focusable="false"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--a)"/><stop offset="1" style="stop-color:var(--b);stop-opacity:.5"/></linearGradient></defs><g fill="url(#g1)"><rect x="20" y="90" width="28" height="60" rx="6"/><rect x="62" y="64" width="28" height="86" rx="6"/><rect x="104" y="80" width="28" height="70" rx="6"/><rect x="146" y="44" width="28" height="106" rx="6"/><rect x="188" y="58" width="28" height="92" rx="6"/><rect x="230" y="22" width="28" height="128" rx="6"/></g><polyline points="34,76 76,50 118,64 160,30 202,42 244,10" fill="none" stroke="#F9FAFB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/></svg></div>
+    <div class="pbody">
+     <div class="meta"><span class="av"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><span class="mt">Sales EDA</span><span class="badge">Learning project</span><span class="mtags"><span>Python</span><span>Pandas</span><span>Matplotlib</span></span></div>
+     <h3>Exploratory Data Analysis – Sales Dataset</h3>
+     <p>Used Python, Pandas, and Matplotlib to explore a sample sales dataset, identify trends, and understand customer purchasing patterns.</p>
+     <p class="lab">Key Learning</p>
+     <ul class="chips"><li class="chip">Data cleaning</li><li class="chip">Exploratory data analysis</li><li class="chip">Data visualization</li><li class="chip">Extracting insights</li></ul>
+     <a class="plink ulink" data-proj="0" href="#"><span>[View Project on GitHub]</span></a>
+    </div>
+   </article>
+   <article class="glass proj p2 reveal" style="--d:.1s">
+    <div class="media"><svg viewBox="0 0 300 160" aria-hidden="true" focusable="false"><defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:var(--a)"/><stop offset="1" style="stop-color:var(--b)"/></linearGradient></defs><rect x="20" y="14" width="260" height="132" rx="14" fill="#111827" stroke="rgba(255,255,255,.14)"/><rect x="20" y="14" width="260" height="30" rx="14" fill="url(#g2)" opacity=".85"/><g fill="rgba(255,255,255,.2)"><rect x="36" y="58" width="60" height="8" rx="4"/><rect x="116" y="58" width="80" height="8" rx="4"/><rect x="216" y="58" width="48" height="8" rx="4"/><rect x="36" y="80" width="48" height="8" rx="4"/><rect x="116" y="80" width="64" height="8" rx="4"/><rect x="216" y="80" width="40" height="8" rx="4"/><rect x="36" y="102" width="68" height="8" rx="4"/><rect x="116" y="102" width="52" height="8" rx="4"/><rect x="216" y="102" width="56" height="8" rx="4"/></g><rect x="36" y="124" width="90" height="8" rx="4" fill="#93C5FD"/><rect x="136" y="124" width="40" height="8" rx="4" fill="#C4B5FD"/></svg></div>
+    <div class="pbody">
+     <div class="meta"><span class="av"><svg aria-hidden="true"><use href="#i-db"/></svg></span><span class="mt">SQL Insights</span><span class="badge">Learning project</span><span class="mtags"><span>SQL</span></span></div>
+     <h3>SQL Business Insights Project</h3>
+     <p>Practiced SQL queries on a sample business database to analyze revenue, customer activity, and product performance.</p>
+     <p class="lab">Key Learning</p>
+     <ul class="chips"><li class="chip">SQL joins</li><li class="chip">GROUP BY</li><li class="chip">Aggregate functions</li><li class="chip">Subqueries</li><li class="chip">Analytical thinking</li></ul>
+     <a class="plink ulink" data-proj="1" href="#"><span>[View Project on GitHub]</span></a>
+    </div>
+   </article>
+   <article class="glass proj p3 reveal" style="--d:.2s">
+    <div class="media"><svg viewBox="0 0 300 160" aria-hidden="true" focusable="false"><defs><linearGradient id="g3" x1="0" y1="1" x2="1" y2="0"><stop offset="0" style="stop-color:var(--b)"/><stop offset="1" style="stop-color:var(--a)"/></linearGradient></defs><path d="M20 140H284M20 140V12" stroke="rgba(255,255,255,.2)" stroke-width="2" fill="none" stroke-linecap="round"/><line x1="30" y1="124" x2="274" y2="30" stroke="url(#g3)" stroke-width="3.5" stroke-linecap="round"/><g fill="#C4B5FD"><circle cx="46" cy="118" r="5"/><circle cx="70" cy="104" r="5"/><circle cx="92" cy="122" r="5"/><circle cx="118" cy="92" r="5"/><circle cx="144" cy="98" r="5"/><circle cx="168" cy="72" r="5"/></g><g fill="#F0ABFC"><circle cx="190" cy="76" r="5"/><circle cx="214" cy="52" r="5"/><circle cx="238" cy="58" r="5"/><circle cx="260" cy="36" r="5"/><circle cx="130" cy="112" r="5"/><circle cx="224" cy="40" r="5"/></g></svg></div>
+    <div class="pbody">
+     <div class="meta"><span class="av"><svg aria-hidden="true"><use href="#i-ml"/></svg></span><span class="mt">Student Prediction</span><span class="badge">Beginner ML</span><span class="mtags"><span>Python</span><span>Machine Learning</span></span></div>
+     <h3>Student Performance Prediction</h3>
+     <p>Built a beginner-level machine learning project to explore how different factors influence student performance using a sample dataset.</p>
+     <p class="lab">Key Learning</p>
+     <ul class="chips"><li class="chip">Data preprocessing</li><li class="chip">Feature selection</li><li class="chip">Model training</li><li class="chip">Model evaluation</li></ul>
+     <a class="plink ulink" data-proj="2" href="#"><span>[View Project on GitHub]</span></a>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="contact" aria-labelledby="ct-h">
+ <div class="wrap">
+  <div class="glass static cbox reveal">
+   <p class="eyebrow">05 / Contact</p>
+   <h2 id="ct-h">Let's Connect</h2>
+   <p class="lead" style="margin-bottom:0">I'm always happy to talk about data, learning and new ideas. Send me an email or find me on the links below.</p>
+   <div class="cgrid">
+    <a class="glass cc" data-link="email" href="#"><span class="ib"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg></span><span><b>Email</b><span class="v"></span></span></a>
+    <a class="glass cc" data-link="linkedin" href="#"><span class="ib"><svg class="ico" aria-hidden="true" style="fill:url(#ig);stroke:none"><use href="#i-linkedin"/></svg></span><span><b>LinkedIn</b><span class="v"></span></span></a>
+    <a class="glass cc" data-link="github" href="#"><span class="ib"><svg class="ico" aria-hidden="true" style="fill:url(#ig);stroke:none"><use href="#i-github"/></svg></span><span><b>GitHub</b><span class="v"></span></span></a>
+    <a class="glass cc" data-link="portfolio" href="#"><span class="ib"><svg class="ico" aria-hidden="true"><use href="#i-globe"/></svg></span><span><b>Portfolio</b><span class="v"></span></span></a>
+   </div>
+   <a class="btn btn-p" data-mailto href="#"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>Send me an email</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p class="tag" style="display:inline-block">Learning Today. Building Tomorrow. Exploring the World of Data &amp; AI.</p>
+  <p>© <span id="yr">2026</span> Anjali</p>
+  <a class="ulink" href="#top">Back to top</a>
+ </div>
+</footer>
+
+<script>
+/* ===== CONFIG: edit the values below, then save. Nothing else needs changing. ===== */
+const CONFIG = {
+  // Your email. Used for the mailto: buttons and the Email cards.
+  email: "dewalianjali@gmail.com",
+  // Paste full URLs including https://. Leave "" to show the [Add ...] placeholder.
+  linkedin: "",   // e.g. "https://www.linkedin.com/in/your-name"
+  github: "",     // e.g. "https://github.com/your-username"
+  portfolio: "",  // e.g. "https://your-username.github.io"
+  // GitHub link for each project card, in order: 1 Sales EDA, 2 SQL Insights, 3 Student Prediction.
+  projectLinks: ["", "", ""],
+  // Words that rotate after "I explore" in the hero. Keep them to your real interests.
+  rotatingWords: ["Data Analytics", "Python", "SQL", "Machine Learning", "Generative AI"],
+  // Skill levels. Allowed values: "Beginner", "Learning", "Practicing", "Building".
+  // Every skill starts at "Learning". Change any value below as you grow.
+  skillGroups: [
+    { title: "Programming & Data", skills: { "Python": "Learning", "Pandas": "Learning", "NumPy": "Learning", "Data Visualization": "Learning" } },
+    { title: "Databases & Analysis", skills: { "SQL": "Learning", "Statistics": "Learning", "Exploratory Data Analysis": "Learning" } },
+    { title: "AI & Machine Learning", skills: { "Machine Learning": "Learning", "Generative AI": "Learning", "Prompt Engineering": "Learning" } }
+  ]
+};
+/* ===== End of CONFIG ===== */
+
+(function () {
+  var LEVELS = ["Beginner", "Learning", "Practicing", "Building"];
+  var PH = { github: "[Add GitHub Profile]", linkedin: "[Add LinkedIn Profile]", portfolio: "[Add Portfolio URL]" };
+  var reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var q = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+  function ext(a, u) { a.href = u; a.target = "_blank"; a.rel = "noopener noreferrer"; }
+  function pend(a) { a.href = "#"; a.addEventListener("click", function (e) { e.preventDefault(); }); }
+
+  q("[data-link]").forEach(function (a) {
+    var k = a.dataset.link, v = a.querySelector(".v");
+    if (k === "email") { a.href = "mailto:" + CONFIG.email; if (v) v.textContent = CONFIG.email; return; }
+    if (CONFIG[k]) { ext(a, CONFIG[k]); if (v) v.textContent = CONFIG[k].replace(/^https?:\/\//, ""); }
+    else { pend(a); if (v) v.textContent = PH[k]; }
+  });
+  q("[data-mailto]").forEach(function (a) { a.href = "mailto:" + CONFIG.email; });
+  q("[data-proj]").forEach(function (a) {
+    var u = CONFIG.projectLinks[+a.dataset.proj];
+    if (u) { ext(a, u); a.firstElementChild.textContent = "View Project on GitHub"; } else pend(a);
+  });
+
+  var grid = document.getElementById("skillGrid");
+  CONFIG.skillGroups.forEach(function (g, gi) {
+    var card = document.createElement("div");
+    card.className = "glass static pad reveal"; card.style.setProperty("--d", gi * .1 + "s");
+    var h = document.createElement("h3"); h.textContent = g.title; card.appendChild(h);
+    Object.keys(g.skills).forEach(function (name) {
+      var lvl = Math.max(0, LEVELS.indexOf(g.skills[name]));
+      var row = document.createElement("div"); row.className = "skill";
+      var n = document.createElement("span"); n.textContent = name;
+      var box = document.createElement("span"); box.className = "lv";
+      var st = document.createElement("span"); st.className = "steps"; st.setAttribute("role", "img");
+      st.setAttribute("aria-label", LEVELS[lvl] + ", level " + (lvl + 1) + " of 4");
+      for (var i = 0; i < 4; i++) { var s = document.createElement("i"); if (i <= lvl) s.className = "on"; st.appendChild(s); }
+      var t = document.createElement("small"); t.textContent = LEVELS[lvl]; t.setAttribute("aria-hidden", "true");
+      box.appendChild(st); box.appendChild(t); row.appendChild(n); row.appendChild(box); card.appendChild(row);
+    });
+    grid.appendChild(card);
+  });
+
+  document.getElementById("yr").textContent = new Date().getFullYear();
+
+  // Rotating hero word
+  var rot = document.getElementById("rot"), words = CONFIG.rotatingWords, wi = 0;
+  if (!reduced && words.length > 1) setInterval(function () {
+    rot.classList.add("out");
+    setTimeout(function () { wi = (wi + 1) % words.length; rot.textContent = words[wi]; rot.classList.remove("out"); }, 350);
+  }, 2600);
+
+  // Menu
+  var burger = document.getElementById("burger"), menu = document.getElementById("menu");
+  function setMenu(o) { menu.classList.toggle("open", o); burger.setAttribute("aria-expanded", String(o)); burger.setAttribute("aria-label", o ? "Close menu" : "Open menu"); }
+  burger.addEventListener("click", function () { setMenu(!menu.classList.contains("open")); });
+  q("#menu a").forEach(function (a) { a.addEventListener("click", function () { setMenu(false); }); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu.classList.contains("open")) { setMenu(false); burger.focus(); } });
+  addEventListener("resize", function () { if (innerWidth >= 860) setMenu(false); });
+
+  // Scroll progress
+  var bar = document.getElementById("prog"), tick = false;
+  function upd() { var h = document.documentElement, p = h.scrollTop / ((h.scrollHeight - h.clientHeight) || 1); bar.style.transform = "scaleX(" + Math.min(1, Math.max(0, p)) + ")"; tick = false; }
+  addEventListener("scroll", function () { if (!tick) { tick = true; requestAnimationFrame(upd); } }, { passive: true }); upd();
+
+  // Cursor spotlight (mouse only)
+  if (matchMedia("(pointer: fine)").matches && !reduced) q(".glass").forEach(function (el) {
+    el.addEventListener("pointermove", function (e) { var r = el.getBoundingClientRect(); el.style.setProperty("--mx", e.clientX - r.left + "px"); el.style.setProperty("--my", e.clientY - r.top + "px"); });
+  });
+
+  // Reveal + active link
+  var rev = q(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }); }, { threshold: .1, rootMargin: "0px 0px -40px 0px" });
+    rev.forEach(function (el) { io.observe(el); });
+    var links = q("a.nl"), map = {};
+    links.forEach(function (a) { map[a.getAttribute("href").slice(1)] = a; });
+    var so = new IntersectionObserver(function (es) { es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      links.forEach(function (a) { a.removeAttribute("aria-current"); });
+      if (map[e.target.id]) map[e.target.id].setAttribute("aria-current", "true");
+    }); }, { rootMargin: "-45% 0px -50% 0px" });
+    ["about", "skills", "projects", "contact"].forEach(function (id) { so.observe(document.getElementById(id)); });
+  } else rev.forEach(function (el) { el.classList.add("in"); });
+})();
+</script>
+</body>
+</html>
